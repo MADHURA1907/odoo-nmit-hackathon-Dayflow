@@ -40,7 +40,7 @@ The project focuses on **database design, modular architecture, security, dynami
 * View system audit logs
 
 
-# System Architecture
+## System Architecture
 
 Dayflow follows a three-layer full-stack architecture:
 
@@ -75,9 +75,9 @@ Dayflow follows a three-layer full-stack architecture:
 
 ---
 
-# Technology Stack
+## Technology Stack
 
-## Frontend
+### Frontend
 
 | Technology   | Purpose                        |
 | ------------ | ------------------------------ |
@@ -88,7 +88,7 @@ Dayflow follows a three-layer full-stack architecture:
 | React Router | Client-side navigation         |
 | Zustand      | State management               |
 
-## Backend
+### Backend
 
 | Technology | Purpose             |
 | ---------- | ------------------- |
@@ -98,7 +98,7 @@ Dayflow follows a three-layer full-stack architecture:
 | JWT        | Authentication      |
 | SQL        | Database operations |
 
-## Development Tools
+### Development Tools
 
 | Tool    | Purpose            |
 | ------- | ------------------ |
@@ -108,9 +108,9 @@ Dayflow follows a three-layer full-stack architecture:
 
 ---
 
-# Database Design & Setup
+## Database Design & Setup
 
-## Primary Database
+### Primary Database
 
 Dayflow uses a **local PostgreSQL database** for persistent application data.
 
@@ -123,27 +123,10 @@ The project intentionally avoids hosted database platforms and keeps the databas
 * Database migration/schema
 * Environment-based database configuration
 
-### Database Connection
-
-Database credentials are stored using environment variables.
-
-Example:
-
-```env
-PORT=5000
-DATABASE_URL=postgresql://postgres:<password>@localhost:5432/dayflow
-JWT_SECRET=<your-long-random-secret>
-CLIENT_URL=http://localhost:5173
-NODE_ENV=development
-```
-
-> **Important:** Never commit `.env` files or database credentials to GitHub.
-
 ---
+### Database Structure
 
-# Database Structure
-
-The system uses a relational database to maintain data consistency and relationships between HR entities.
+The system uses a relational database to maintain data consistency and relationships between HR & employees entities.
 
 The major data areas include:
 
@@ -161,7 +144,7 @@ Users
  └── Audit Logs
 ```
 
-# Authentication & Authorization
+## Authentication & Authorization
 
 Dayflow uses **JSON Web Tokens (JWT)** for authentication.
 
@@ -213,28 +196,6 @@ Role-based authorization ensures that sensitive HR operations are available only
 
 ---
 
-# Third-Party Services
-
-The project intentionally minimizes third-party services.
-
-The application does **not rely on**:
-
-* Firebase
-* Supabase
-* MongoDB Atlas
-* Hosted database platforms
-
-The primary application database is a **local PostgreSQL database**.
-
-External APIs are also kept to a minimum so that the application remains easier to control, debug, maintain, and deploy.
-
----
-Run the project's migration/schema scripts from the backend migration directory.
-
-Verify that PostgreSQL is running before starting the backend.
-
----
-
 ##  Backend Setup
 
 ```bash
@@ -271,7 +232,7 @@ http://localhost:5000
 
 ---
 
-## 4. Frontend Setup
+## Frontend Setup
 
 Open a new terminal:
 
@@ -326,7 +287,7 @@ http://localhost:5173
                            ▼
                      Audit Logs
 ```
-# Conclusion
+## Conclusion
 
 **Dayflow** demonstrates the development of a complete full-stack HR Management System using a structured and modular architecture.
 to provide a centralized platform for:
@@ -345,15 +306,4 @@ to provide a centralized platform for:
 The system is designed to be **secure, maintainable, scalable, user-friendly, and easy to extend**.
 
 ---
-
-## Team
-
-**Dayflow — HR Management System**
-
-**Team Size:** 3 Members
-
-Developed collaboratively using **Git, GitHub, React, Node.js, Express.js, and PostgreSQL**.
-
----
-
 > **Dayflow — Simplifying Everyday HR Management.**
