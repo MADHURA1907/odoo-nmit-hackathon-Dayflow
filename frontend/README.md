@@ -1,55 +1,16 @@
-# Dayflow Frontend
+# React + Vite
 
-Frontend application for the Dayflow Human Resource Management System (HRMS).
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-## Tech Stack
+Currently, two official plugins are available:
 
-- React
-- Vite
-- Tailwind CSS
-- React Router
-- Framer Motion
-- Socket.IO Client
-- Recharts
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Frontend Modules
+## React Compiler
 
-### Authentication
-- Registration
-- Email verification
-- Login
-- Logout
-- Role-based access
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-### Employee
-- Employee Dashboard
-- Profile Management
-- Attendance
-- Check-in / Check-out
-- Leave Requests
-- Leave History
-- Payroll
-- Notifications
+## Expanding the Oxlint configuration
 
-### Admin / HR
-- HR Dashboard
-- Employee Management
-- Employee Details
-- Attendance Management
-- Leave Approval / Rejection
-- Payroll Management
-- Salary Structure
-- Notifications
-- Reports & Analytics
-
-## UI Requirements
-
-- Responsive desktop, tablet and mobile layouts
-- Professional HR SaaS interface
-- Loading states
-- Empty states
-- Error states
-- Form validation
-- Toast notifications
-- Accessible components
-- Realtime UI updates using Socket.IO
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
