@@ -113,7 +113,6 @@ The application follows:
 | ------- | ------------------ |
 | Git     | Version control    |
 | GitHub  | Team collaboration |
-| Postman | API testing        |
 | VS Code | Development        |
 
 ---
